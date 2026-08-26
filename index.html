@@ -1,137 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hung's Portfolio</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Hung Nguyen's portfolio — a comic-panel pocket dimension holding five student software projects."
+    />
+    <meta name="theme-color" content="#0b3558" />
+    <title>Hung Nguyen | Portfolio</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <!-- ====== NAVBAR ====== -->
-  <nav class="nav">
-    <div class="nav-inner">
-      <div class="brand">KA-BOOM! Hung's Portfolio</div>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <label class="menu-btn" for="menu-toggle">☰ Menu</label>
-      <input class="menu-toggle" type="checkbox" id="menu-toggle" />
+    <!-- ====== HEADER ====== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <strong>Hung Nguyen</strong>
+          <span>Portfolio</span>
+        </a>
 
-      <div class="spacer"></div>
-      <div class="links">
-        <a href="#home">Home</a>
-        <a href="#about">About Me</a>
-        <a href="#projects">My Projects</a>
-        <a href="#contact">Contact</a>
+        <div class="header-spacer"></div>
+
+        <input class="menu-toggle" type="checkbox" id="menu-toggle" />
+        <label class="menu-btn" for="menu-toggle">☰ Menu</label>
+
+        <nav class="site-nav" aria-label="Portfolio sections">
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
       </div>
-    </div>
-  </nav>
+    </header>
 
-  <!-- ====== HOME ====== -->
-  <section id="home" class="panel">
-    <h1>POW! Welcome to My Pocket Dimension 💥💥💥</h1>
-  </section>
+    <main id="main" tabindex="-1">
+      <!-- ====== HERO ====== -->
+      <section class="hero" id="top">
+        <div class="container hero-panel">
+          <div class="hero-grid">
+            <div>
+              <p class="eyebrow">Personal portfolio</p>
+              <h1>Hung's Pocket Dimension</h1>
+              <p class="hero-copy">
+                I'm Hung Nguyen, and this portfolio runs on my love of comic books. Inside are the
+                projects I've built so far — a Spotify wrap generator, a computer-vision ASL game, a
+                peer-to-peer lending site, and more. It's a work in progress. Have a look around.
+              </p>
+            </div>
 
-  <!-- ====== ABOUT ====== -->
-  <section id="about" class="panel">
-    <h2>About Me</h2>
-    <div class="grid">
-      <div class="col-12">
-        <p>
-        Hi, I’m <strong>Hung Nguyen</strong>. As you can probably tell, this portfolio is powered by my love of comic books.
-        I recently saw the new <strong>Superman</strong> movie and it inspired me to make a comic theme portfolio.
-        This little “pocket dimension” is a work in progress, meant to showcase the projects I’ve built and a few of my other interests.
-        Thanks for stopping by—enjoy exploring!
-        </p>
-      </div>
-    </div>
-  </section>
+            <aside class="dialogue" aria-label="Opening dialogue">
+              <p class="narrator-box">Five builds inside · One still in progress</p>
+              <p class="bubble"><strong>HUNG:</strong> Every project in here started as a what-if.</p>
+              <p class="bubble bubble-right"><strong>ALSO HUNG:</strong> So scroll down and pick one.</p>
+              <div class="fx-row" aria-hidden="true">
+                <span>KA-BOOM!</span>
+                <span>POW!</span>
+              </div>
+            </aside>
+          </div>
 
-  <!-- ====== PROJECTS ====== -->
-  <section id="projects" class="panel">
-    <h2>My Projects</h2>
+          <dl class="hero-meta">
+            <div>
+              <dt>Projects</dt>
+              <dd>Five builds in this portfolio</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Web apps, computer vision, smart contracts</dd>
+            </div>
+            <div>
+              <dt>In development</dt>
+              <dd>Quinn Signer</dd>
+            </div>
+            <div>
+              <dt>Inspired by</dt>
+              <dd>Comic books, obviously</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
 
-    <div class="grid">
-      <!-- Project 1 -->
-      <div class="col-4">
-        <div class="card">
-          <img src="wrappify.png" alt="Screenshot of Project 1" class="project-img">
-          <h3>Wrappify</h3>
-          <p>A fun app that allows you to make and save your own custom Spotify wraps.</p>
-          <div class="card-actions">
-            <a href="https://docs.google.com/presentation/d/1Amks4X9J7czODmxLtDX1ohOQezymFkDIIONPQ5KXFXA/edit?usp=sharing" class="btn">Learn More</a>
+      <!-- ====== ABOUT ====== -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">01 · About me</p>
+              <h2>Who's behind the panels.</h2>
+            </div>
+            <p class="section-intro">
+              Student developer, comic reader, and a reliable starter of side projects — a few of
+              which actually get finished.
+            </p>
+          </div>
+
+          <p class="about-copy">
+            This little pocket dimension is meant to showcase the projects I've built and a few of my
+            other interests. Some of it came out of hackathons, some out of coursework, and some out
+            of an idea I couldn't stop thinking about. Thanks for stopping by — enjoy exploring.
+          </p>
+
+          <aside class="spark-card" aria-labelledby="spark-title">
+            <span class="spark-mark" aria-hidden="true">Spark!</span>
+            <div>
+              <p class="spark-label">Where this came from</p>
+              <h3 id="spark-title">One movie, one theme</h3>
+              <p>
+                I recently saw the new <em>Superman</em> movie and it inspired me to build a
+                comic-themed portfolio. Halftone dots, heavy panel borders, and a lot of bold type
+                later, here we are.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ====== PROJECTS ====== -->
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">02 · My projects</p>
+              <h2>Five builds, one dimension.</h2>
+            </div>
+            <p class="section-intro">
+              Each card links out to a deck or a demo video with more detail on how it was built.
+            </p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <figure class="project-shot">
+                <img src="wrappify.png" alt="Screenshot of the Wrappify app" loading="lazy" />
+                <figcaption class="tag-pill">Web app</figcaption>
+              </figure>
+              <div class="project-body">
+                <p class="card-label">Music · Personalization</p>
+                <h3>Wrappify</h3>
+                <p>A fun app that lets you make and save your own custom Spotify wraps.</p>
+                <a
+                  class="btn"
+                  href="https://docs.google.com/presentation/d/1Amks4X9J7czODmxLtDX1ohOQezymFkDIIONPQ5KXFXA/edit?usp=sharing"
+                >
+                  Learn more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <figure class="project-shot">
+                <img src="quinnsigner.png" alt="Screenshot of Quinn Signer" loading="lazy" />
+                <figcaption class="tag-pill">In development</figcaption>
+              </figure>
+              <div class="project-body">
+                <p class="card-label">Computer vision · Accessibility</p>
+                <h3>Quinn Signer</h3>
+                <p>
+                  A computer-vision-powered game that helps parents of deaf children learn ASL in a
+                  fun, engaging way.
+                </p>
+                <a
+                  class="btn"
+                  href="https://docs.google.com/presentation/d/1DbyHau0GC8GsXV9bb-Z0G-VQDGeNEq7fp7F6jyX6-ek/edit?usp=sharing"
+                >
+                  Learn more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <figure class="project-shot">
+                <img src="lendquest.png" alt="Screenshot of the LendQuest site" loading="lazy" />
+                <figcaption class="tag-pill">Smart contracts</figcaption>
+              </figure>
+              <div class="project-body">
+                <p class="card-label">Fintech · Peer to peer</p>
+                <h3>Lend Quest</h3>
+                <p>A smart-contract-powered peer-to-peer lending website.</p>
+                <a
+                  class="btn"
+                  href="https://docs.google.com/presentation/d/1s5WP6Bal4tA2Cf0LW5XtXRcQqzK2xcx41VC73cE90_k/edit?usp=sharing"
+                >
+                  Learn more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <figure class="project-shot">
+                <img src="atlplates.png" alt="Screenshot of the Atlanta Plates app" loading="lazy" />
+                <figcaption class="tag-pill">Web app</figcaption>
+              </figure>
+              <div class="project-body">
+                <p class="card-label">Food · Logging</p>
+                <h3>Atlanta Plates</h3>
+                <p>A delicious app that lets you log your favorite restaurants in Atlanta.</p>
+                <a
+                  class="btn"
+                  href="https://docs.google.com/presentation/d/1619jS3wq4V0pFsXknj9zDo3V8ADVm87EwQLE0d2H968/edit?usp=sharing"
+                >
+                  Learn more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <figure class="project-shot">
+                <img src="burrow.png" alt="Screenshot of the Burrow sublease site" loading="lazy" />
+                <figcaption class="tag-pill">Hackathon</figcaption>
+              </figure>
+              <div class="project-body">
+                <p class="card-label">Housing · HackGT 12</p>
+                <h3>Burrow</h3>
+                <p>
+                  A website where college students can find and list subleases. Built for HackGT 12.
+                </p>
+                <a class="btn" href="https://youtu.be/YS75cHcpfw4">
+                  Learn more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- Project 3 -->
-      <div class="col-4">
-        <div class="card">
-          <img src="quinnsigner.png" alt="Screenshot of Project 3" class="project-img">
-          <h3>Quinn Signer (In Development)</h3>
-          <p>Developing a computer-vision-powered game that helps parents of deaf children learn ASL in a fun, engaging way.</p>
-          <div class="card-actions">
-            <a href="https://docs.google.com/presentation/d/1DbyHau0GC8GsXV9bb-Z0G-VQDGeNEq7fp7F6jyX6-ek/edit?usp=sharing" class="btn">Learn More</a>
+      <!-- ====== CONTACT ====== -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">03 · Contact</p>
+              <h2>Say hello.</h2>
+            </div>
+            <p class="section-intro">
+              Email gets the fastest reply. I'm happy to talk about any of the projects above.
+            </p>
           </div>
+
+          <article class="contact-panel">
+            <p class="card-label">Open to internships and collaborations</p>
+            <h3>Let's build something.</h3>
+            <p>
+              If you want to know more about a project, have an idea you want a second pair of hands
+              on, or just want to argue about comics, any of these work.
+            </p>
+            <div class="contact-actions">
+              <a class="btn" href="mailto:hungtn1014@gmail.com">
+                Email me <span aria-hidden="true">→</span>
+              </a>
+              <a class="btn" href="https://www.linkedin.com/in/hungtn1014" target="_blank" rel="noopener">
+                LinkedIn <span aria-hidden="true">→</span>
+              </a>
+              <a class="btn" href="https://www.instagram.com/ughhung" target="_blank" rel="noopener">
+                Instagram <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
         </div>
+      </section>
+    </main>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p><strong>Hung Nguyen</strong> · Portfolio</p>
+        <p>Powered by 💥 and code.</p>
       </div>
-
-      <!-- Project 5 -->
-      <div class="col-4">
-        <div class="card">
-          <img src="lendquest.png" alt="Screenshot of Project 5" class="project-img">
-          <h3>Lend Quest</h3>
-          <p>LendQuest is a smart contract–powered peer-to-peer lending website.</p>
-          <div class="card-actions">
-            <a href="https://docs.google.com/presentation/d/1s5WP6Bal4tA2Cf0LW5XtXRcQqzK2xcx41VC73cE90_k/edit?usp=sharing" class="btn">Learn More</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 2 -->
-      <div class="col-4">
-        <div class="card">
-          <img src="atlplates.png" alt="Screenshot of Project 2" class="project-img">
-          <h3>Atlanta Plates</h3>
-          <p>A delicous app that allows you to log your favorite restaurants in Atlanta.</p>
-          <div class="card-actions">
-            <a href="https://docs.google.com/presentation/d/1619jS3wq4V0pFsXknj9zDo3V8ADVm87EwQLE0d2H968/edit?usp=sharing" class="btn">Learn More</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 4 -->
-      <div class="col-4">
-        <div class="card">
-          <img src="burrow.png" alt="Screenshot of Project 4" class="project-img">
-          <h3>Burrow</h3>
-          <p>A website where college students can find and list subleases. Created for a hackathon, HackGT 12.</p>
-          <div class="card-actions">
-            <a href="https://youtu.be/YS75cHcpfw4" class="btn">Learn More</a>
-          </div>
-        </div>
-      </div>
-
-
-    </div>
-  </section>
-
-  <!-- ====== FOOTER (Contact) ====== -->
-  <footer id="contact">
-    <p class="small">Powered by 💥 and code.</p>
-    <div class="footer-actions">
-      <a href="mailto:hungtn1014@gmail.com" class="btn">hungtn1014@gmail.com</a>
-      <a href="https://www.linkedin.com/in/hungtn1014" class="btn" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.instagram.com/ughhung" class="btn" target="_blank" rel="noopener">Instagram</a>
-    </div>
-  </footer>
-  
-</body>
+    </footer>
+  </body>
 </html>
-
-
-
-
