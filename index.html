@@ -9,6 +9,26 @@
     />
     <meta name="theme-color" content="#0b3558" />
     <title>Hung Nguyen | Portfolio</title>
+    <link rel="canonical" href="https://ughhung.github.io/" />
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+
+    <!-- Social preview (absolute URLs required) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ughhung.github.io/" />
+    <meta property="og:site_name" content="Hung Nguyen" />
+    <meta property="og:title" content="Hung Nguyen | Portfolio" />
+    <meta
+      property="og:description"
+      content="A comic-panel pocket dimension holding five student software projects — a Spotify wrap generator, a computer-vision ASL game, a peer-to-peer lending contract and more."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Hung Nguyen | Portfolio" />
+    <meta
+      name="twitter:description"
+      content="A comic-panel pocket dimension holding five student software projects."
+    />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -27,7 +47,6 @@
       <div class="container header-inner">
         <a class="brand" href="#top">
           <strong>Hung Nguyen</strong>
-          <span>Portfolio</span>
         </a>
 
         <div class="header-spacer"></div>
@@ -50,186 +69,344 @@
         <div class="container hero-panel">
           <div class="hero-grid">
             <div>
-              <p class="eyebrow">Personal portfolio</p>
               <h1>Hung's Pocket Dimension</h1>
               <p class="hero-copy">
-                I'm Hung Nguyen, and this portfolio runs on my love of comic books. Inside are the
-                projects I've built so far — a Spotify wrap generator, a computer-vision ASL game, a
-                peer-to-peer lending site, and more. It's a work in progress. Have a look around.
+                Hi, my name is Hung, and this is my portfolio. 
+                As you can tell it is inspired heavily by my love for comic books. 
+                Inside are the projects I've built so far and some random other things!
               </p>
             </div>
 
-            <aside class="dialogue" aria-label="Opening dialogue">
-              <p class="narrator-box">Five builds inside · One still in progress</p>
-              <p class="bubble"><strong>HUNG:</strong> Every project in here started as a what-if.</p>
-              <p class="bubble bubble-right"><strong>ALSO HUNG:</strong> So scroll down and pick one.</p>
-              <div class="fx-row" aria-hidden="true">
-                <span>KA-BOOM!</span>
-                <span>POW!</span>
-              </div>
+            <aside class="fx-stage" aria-label="Comic sound effects">
+              <span class="fx fx-kaboom" aria-hidden="true">KA-BOOM!</span>
+              <span class="fx fx-pow" aria-hidden="true">POW!</span>
+              <span class="fx fx-zap" aria-hidden="true">ZAP!</span>
+              <span class="fx fx-boom" aria-hidden="true">BOOM!</span>
             </aside>
           </div>
-
-          <dl class="hero-meta">
-            <div>
-              <dt>Projects</dt>
-              <dd>Five builds in this portfolio</dd>
-            </div>
-            <div>
-              <dt>Focus</dt>
-              <dd>Web apps, computer vision, smart contracts</dd>
-            </div>
-            <div>
-              <dt>In development</dt>
-              <dd>Quinn Signer</dd>
-            </div>
-            <div>
-              <dt>Inspired by</dt>
-              <dd>Comic books, obviously</dd>
-            </div>
-          </dl>
         </div>
       </section>
 
       <!-- ====== ABOUT ====== -->
       <section class="section" id="about">
         <div class="container">
-          <div class="section-heading">
+          <div class="section-heading section-heading-solo">
             <div>
               <p class="section-label">01 · About me</p>
               <h2>Who's behind the panels.</h2>
             </div>
-            <p class="section-intro">
-              Student developer, comic reader, and a reliable starter of side projects — a few of
-              which actually get finished.
-            </p>
           </div>
 
           <p class="about-copy">
-            This little pocket dimension is meant to showcase the projects I've built and a few of my
-            other interests. Some of it came out of hackathons, some out of coursework, and some out
-            of an idea I couldn't stop thinking about. Thanks for stopping by — enjoy exploring.
+            I enjoy building projects that can make an impact, even a small one. 
+            Right now my main interests are cybersecurity and healthcare — I'm drawn to healthcare especially because it feels like where I can make the most difference. 
+            When I'm coding, I love that I can let my imagination run wild and build almost anything. 
+            Outside of that, I'm currently obsessed with Lantern and Adults. 
+            I also love cooking, especially soups right now — bún bò huế is my go-to.
           </p>
-
-          <aside class="spark-card" aria-labelledby="spark-title">
-            <span class="spark-mark" aria-hidden="true">Spark!</span>
-            <div>
-              <p class="spark-label">Where this came from</p>
-              <h3 id="spark-title">One movie, one theme</h3>
-              <p>
-                I recently saw the new <em>Superman</em> movie and it inspired me to build a
-                comic-themed portfolio. Halftone dots, heavy panel borders, and a lot of bold type
-                later, here we are.
-              </p>
-            </div>
-          </aside>
         </div>
       </section>
 
       <!-- ====== PROJECTS ====== -->
       <section class="section section-alt" id="projects">
         <div class="container">
-          <div class="section-heading">
+          <div class="section-heading section-heading-solo">
             <div>
               <p class="section-label">02 · My projects</p>
-              <h2>Five builds, one dimension.</h2>
+              <h2>Five Projects.</h2>
             </div>
-            <p class="section-intro">
-              Each card links out to a deck or a demo video with more detail on how it was built.
-            </p>
           </div>
 
           <div class="project-grid">
             <article class="project-card">
               <figure class="project-shot">
-                <img src="wrappify.png" alt="Screenshot of the Wrappify app" loading="lazy" />
+                <img src="images/wrappify.png" alt="Screenshot of the Wrappify app" loading="lazy" />
                 <figcaption class="tag-pill">Web app</figcaption>
               </figure>
               <div class="project-body">
                 <p class="card-label">Music · Personalization</p>
                 <h3>Wrappify</h3>
                 <p>A fun app that lets you make and save your own custom Spotify wraps.</p>
-                <a
-                  class="btn"
-                  href="https://docs.google.com/presentation/d/1Amks4X9J7czODmxLtDX1ohOQezymFkDIIONPQ5KXFXA/edit?usp=sharing"
-                >
-                  Learn more <span aria-hidden="true">→</span>
-                </a>
+                <button class="card-trigger" type="button" data-comic="comic-wrappify" data-title="Wrappify">
+                  Read<span class="sr-only"> Wrappify\'s comic</span> <span aria-hidden="true">→</span>
+                </button>
               </div>
+
+              <!-- One-page comic for the modal: 5 panels -->
+              <template id="comic-wrappify">
+                <div class="comic-page">
+                  <div class="panel panel-lead">
+                    <p class="panel-caption">Music · Personalization</p>
+                    <h3 class="panel-title">Wrappify</h3>
+                    <p class="panel-tagline">Your music, your Wrapped — whenever you want it.</p>
+                  </div>
+
+                  <div class="panel panel-tall panel-problem">
+                    <p class="panel-caption">The problem</p>
+                    <p class="panel-hook">Once a year.</p>
+                    <p class="panel-copy">Spotify Wrapped shows up in December and then it's gone. No way to look back at last month, no way to keep the wraps you liked, and nothing interactive to do with any of it.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">What it is</p>
+                    <p class="panel-copy">Spotify only hands out Wrapped once a year. Wrappify plugs into your Spotify account and builds a personalized listening summary for any timeframe you pick, keeps an archive of every wrap you've made, and turns your listening history into interactive games.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">Tech stack</p>
+                    <ul class="chip-row">
+                      <li>HTML</li>
+                      <li>CSS</li>
+                      <li>JavaScript</li>
+                      <li>Python</li>
+                      <li>Django</li>
+                      <li>SQLite</li>
+                      <li>Spotify Web API</li>
+                      <li>OAuth</li>
+                    </ul>
+                    <p class="panel-note">Production rebuild planned on Next.js, TypeScript, PostgreSQL, Clerk and Vercel.</p>
+                  </div>
+
+                  <div class="panel panel-wide panel-end">
+                    <p class="panel-caption">See it for yourself</p>
+                    <p class="panel-copy">The deck walks through the problem, the build and what I learned wiring a frontend, backend, database and external API together.</p>
+                    <div class="panel-links">
+                      <a class="btn" href="https://docs.google.com/presentation/d/1Amks4X9J7czODmxLtDX1ohOQezymFkDIIONPQ5KXFXA/edit?usp=sharing" target="_blank" rel="noopener">Open the deck <span aria-hidden="true">→</span></a>
+                    </div>
+                  </div>
+                </div>
+              </template>
             </article>
 
             <article class="project-card">
               <figure class="project-shot">
-                <img src="quinnsigner.png" alt="Screenshot of Quinn Signer" loading="lazy" />
+                <img src="images/quinnsigner.png" alt="Screenshot of Quinn Signer" loading="lazy" />
                 <figcaption class="tag-pill">In development</figcaption>
               </figure>
               <div class="project-body">
                 <p class="card-label">Computer vision · Accessibility</p>
                 <h3>Quinn Signer</h3>
-                <p>
-                  A computer-vision-powered game that helps parents of deaf children learn ASL in a
-                  fun, engaging way.
-                </p>
-                <a
-                  class="btn"
-                  href="https://docs.google.com/presentation/d/1DbyHau0GC8GsXV9bb-Z0G-VQDGeNEq7fp7F6jyX6-ek/edit?usp=sharing"
-                >
-                  Learn more <span aria-hidden="true">→</span>
-                </a>
+                <p>A computer-vision-powered game that helps parents of deaf children learn ASL in a fun, engaging way.</p>
+                <button class="card-trigger" type="button" data-comic="comic-quinn" data-title="Quinn Signer">
+                  Read<span class="sr-only"> Quinn Signer\'s comic</span> <span aria-hidden="true">→</span>
+                </button>
               </div>
+
+              <!-- One-page comic for the modal: 5 panels -->
+              <template id="comic-quinn">
+                <div class="comic-page">
+                  <div class="panel panel-lead">
+                    <p class="panel-caption">Computer vision · Accessibility</p>
+                    <h3 class="panel-title">Quinn Signer</h3>
+                    <p class="panel-tagline">Say nothing, change everything.</p>
+                  </div>
+
+                  <div class="panel panel-tall panel-problem">
+                    <p class="panel-caption">The problem</p>
+                    <p class="panel-hook">95%</p>
+                    <p class="panel-copy">of Deaf children are born to hearing parents, and many never learn to sign. Without early language exposure, kids face Language Deprivation Syndrome — and are 3–10&#215; more likely to face mental health challenges.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">What it is</p>
+                    <p class="panel-copy">95% of Deaf children are born to hearing parents, and many of those parents never learn to sign — leaving kids exposed to Language Deprivation Syndrome. Quinn Signer teaches ASL as a game: an infinite runner set in the Lattice Age where you dodge obstacles and sign words to win encounters and recover Signal Shards.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">Tech stack</p>
+                    <ul class="chip-row">
+                      <li>Unity</li>
+                      <li>C#</li>
+                      <li>Python</li>
+                      <li>SLR toolkits</li>
+                      <li>Webcam input</li>
+                    </ul>
+                    <p class="panel-note">A Georgia Tech research project built by two programmers, a writer and a concept artist.</p>
+                  </div>
+
+                  <div class="panel panel-wide panel-end">
+                    <p class="panel-caption">See it for yourself</p>
+                    <p class="panel-copy">The deck covers the research behind it, the Lattice Age story and how the sign-based combat loop works.</p>
+                    <div class="panel-links">
+                      <a class="btn" href="https://docs.google.com/presentation/d/1DbyHau0GC8GsXV9bb-Z0G-VQDGeNEq7fp7F6jyX6-ek/edit?usp=sharing" target="_blank" rel="noopener">Open the deck <span aria-hidden="true">→</span></a>
+                    </div>
+                  </div>
+                </div>
+              </template>
             </article>
 
             <article class="project-card">
               <figure class="project-shot">
-                <img src="lendquest.png" alt="Screenshot of the LendQuest site" loading="lazy" />
+                <img src="images/lendquest.png" alt="Screenshot of the LendQuest site" loading="lazy" />
                 <figcaption class="tag-pill">Smart contracts</figcaption>
               </figure>
               <div class="project-body">
                 <p class="card-label">Fintech · Peer to peer</p>
                 <h3>Lend Quest</h3>
                 <p>A smart-contract-powered peer-to-peer lending website.</p>
-                <a
-                  class="btn"
-                  href="https://docs.google.com/presentation/d/1s5WP6Bal4tA2Cf0LW5XtXRcQqzK2xcx41VC73cE90_k/edit?usp=sharing"
-                >
-                  Learn more <span aria-hidden="true">→</span>
-                </a>
+                <button class="card-trigger" type="button" data-comic="comic-lendquest" data-title="Lend Quest">
+                  Read<span class="sr-only"> Lend Quest\'s comic</span> <span aria-hidden="true">→</span>
+                </button>
               </div>
+
+              <!-- One-page comic for the modal: 5 panels -->
+              <template id="comic-lendquest">
+                <div class="comic-page">
+                  <div class="panel panel-lead">
+                    <p class="panel-caption">Fintech · Peer to peer</p>
+                    <h3 class="panel-title">Lend Quest</h3>
+                    <p class="panel-tagline">A smarter way to borrow and lend — powered by smart contracts.</p>
+                  </div>
+
+                  <div class="panel panel-tall panel-problem">
+                    <p class="panel-caption">The problem</p>
+                    <p class="panel-hook">Ask the bank.</p>
+                    <p class="panel-copy">Approvals are slow and paperwork-heavy, intermediaries stack fees on top of the lender's premium, and centralized credit scoring quietly excludes anyone with a thin file — without ever showing how the decision got made.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">What it is</p>
+                    <p class="panel-copy">LendQuest is a peer-to-peer marketplace: a borrower posts principal, interest rate and duration and locks collateral in the contract, and a lender funds it directly. Repay on time and the contract releases the collateral — default and the lender seizes it.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">Tech stack</p>
+                    <ul class="chip-row">
+                      <li>Solidity</li>
+                      <li>JavaScript</li>
+                      <li>HTML</li>
+                      <li>CSS</li>
+                      <li>Remix IDE</li>
+                    </ul>
+                    <p class="panel-note">On-chain reputation earns collateral discounts: every 5 points cuts 2%, down to a 130% floor.</p>
+                  </div>
+
+                  <div class="panel panel-wide panel-end">
+                    <p class="panel-caption">See it for yourself</p>
+                    <p class="panel-copy">Built for MGT 4074. The deck breaks down the loan struct, the repayment and liquidation paths, and the reputation tiers.</p>
+                    <div class="panel-links">
+                      <a class="btn" href="https://docs.google.com/presentation/d/1s5WP6Bal4tA2Cf0LW5XtXRcQqzK2xcx41VC73cE90_k/edit?usp=sharing" target="_blank" rel="noopener">Open the deck <span aria-hidden="true">→</span></a>
+                      <a class="btn" href="https://github.com/ughhung/LendQuest" target="_blank" rel="noopener">View the code <span aria-hidden="true">→</span></a>
+                    </div>
+                  </div>
+                </div>
+              </template>
             </article>
 
             <article class="project-card">
               <figure class="project-shot">
-                <img src="atlplates.png" alt="Screenshot of the Atlanta Plates app" loading="lazy" />
+                <img src="images/atlplates.png" alt="Screenshot of the Atlanta Plates app" loading="lazy" />
                 <figcaption class="tag-pill">Web app</figcaption>
               </figure>
               <div class="project-body">
                 <p class="card-label">Food · Logging</p>
                 <h3>Atlanta Plates</h3>
                 <p>A delicious app that lets you log your favorite restaurants in Atlanta.</p>
-                <a
-                  class="btn"
-                  href="https://docs.google.com/presentation/d/1619jS3wq4V0pFsXknj9zDo3V8ADVm87EwQLE0d2H968/edit?usp=sharing"
-                >
-                  Learn more <span aria-hidden="true">→</span>
-                </a>
+                <button class="card-trigger" type="button" data-comic="comic-atlplates" data-title="Atlanta Plates">
+                  Read<span class="sr-only"> Atlanta Plates\'s comic</span> <span aria-hidden="true">→</span>
+                </button>
               </div>
+
+              <!-- One-page comic for the modal: 5 panels -->
+              <template id="comic-atlplates">
+                <div class="comic-page">
+                  <div class="panel panel-lead">
+                    <p class="panel-caption">Food · Logging</p>
+                    <h3 class="panel-title">Atlanta Plates</h3>
+                    <p class="panel-tagline">Keep track of every restaurant worth going back to.</p>
+                  </div>
+
+                  <div class="panel panel-tall panel-problem">
+                    <p class="panel-caption">The problem</p>
+                    <p class="panel-hook">Where was that place?</p>
+                    <p class="panel-copy">Atlanta has more good restaurants than anyone can keep straight, and the ones worth going back to end up scattered across screenshots, texts and memory.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">What it is</p>
+                    <p class="panel-copy">A simple food app for the Atlanta area. Make an account, search for restaurants, open one up for the details, and save the good ones to your list — then find them again on your profile and leave a review.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">What you can do</p>
+                    <ul class="chip-row">
+                      <li>Create an account</li>
+                      <li>Search restaurants</li>
+                      <li>Restaurant detail pages</li>
+                      <li>Save favorites</li>
+                      <li>Your profile list</li>
+                      <li>Write reviews</li>
+                    </ul>
+                  </div>
+
+                  <div class="panel panel-wide panel-end">
+                    <p class="panel-caption">See it for yourself</p>
+                    <p class="panel-copy">The deck is a screen-by-screen walkthrough of the whole app.</p>
+                    <div class="panel-links">
+                      <a class="btn" href="https://docs.google.com/presentation/d/1619jS3wq4V0pFsXknj9zDo3V8ADVm87EwQLE0d2H968/edit?usp=sharing" target="_blank" rel="noopener">Open the deck <span aria-hidden="true">→</span></a>
+                    </div>
+                  </div>
+                </div>
+              </template>
             </article>
 
             <article class="project-card">
               <figure class="project-shot">
-                <img src="burrow.png" alt="Screenshot of the Burrow sublease site" loading="lazy" />
+                <img src="images/burrow.png" alt="Screenshot of the Burrow sublease site" loading="lazy" />
                 <figcaption class="tag-pill">Hackathon</figcaption>
               </figure>
               <div class="project-body">
                 <p class="card-label">Housing · HackGT 12</p>
                 <h3>Burrow</h3>
-                <p>
-                  A website where college students can find and list subleases. Built for HackGT 12.
-                </p>
-                <a class="btn" href="https://youtu.be/YS75cHcpfw4">
-                  Learn more <span aria-hidden="true">→</span>
-                </a>
+                <p>A website where college students can find and list subleases. Built for HackGT 12.</p>
+                <button class="card-trigger" type="button" data-comic="comic-burrow" data-title="Burrow">
+                  Read<span class="sr-only"> Burrow\'s comic</span> <span aria-hidden="true">→</span>
+                </button>
               </div>
+
+              <!-- One-page comic for the modal: 5 panels -->
+              <template id="comic-burrow">
+                <div class="comic-page">
+                  <div class="panel panel-lead">
+                    <p class="panel-caption">Housing · HackGT 12</p>
+                    <h3 class="panel-title">Burrow</h3>
+                    <p class="panel-tagline">Student housing made easier.</p>
+                  </div>
+
+                  <div class="panel panel-tall panel-problem">
+                    <p class="panel-caption">The problem</p>
+                    <p class="panel-hook">Check the group chat.</p>
+                    <p class="panel-copy">Every semester Georgia Tech students post in Snapchat groups and GroupMe chats asking if anyone is subleasing for a few months. The whole process was scattered and unreliable.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">What it is</p>
+                    <p class="panel-copy">Every semester Georgia Tech students hunt for subleases in Snapchat and GroupMe threads. Burrow puts it all in one place: residents list a place with cost, availability, location, room count, size, utilities and photos, and renters filter by budget and timeframe, saving favorites for later.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">Tech stack</p>
+                    <ul class="chip-row">
+                      <li>Next.js</li>
+                      <li>React</li>
+                      <li>TypeScript</li>
+                      <li>PostgreSQL</li>
+                      <li>Prisma</li>
+                      <li>Vercel</li>
+                    </ul>
+                    <p class="panel-note">Scoped, split and shipped inside the HackGT 12 weekend.</p>
+                  </div>
+
+                  <div class="panel panel-wide panel-end">
+                    <p class="panel-caption">See it for yourself</p>
+                    <p class="panel-copy">Watch the demo for the full flow, or read the writeup on Devpost.</p>
+                    <div class="panel-links">
+                      <a class="btn" href="https://youtu.be/YS75cHcpfw4" target="_blank" rel="noopener">Watch the demo <span aria-hidden="true">→</span></a>
+                      <a class="btn" href="https://devpost.com/software/burrow-m4ni39" target="_blank" rel="noopener">Read the writeup <span aria-hidden="true">→</span></a>
+                    </div>
+                  </div>
+                </div>
+              </template>
             </article>
           </div>
         </div>
@@ -244,26 +421,22 @@
               <h2>Say hello.</h2>
             </div>
             <p class="section-intro">
-              Email gets the fastest reply. I'm happy to talk about any of the projects above.
+              Email me or send me a message on LinkedIn!
             </p>
           </div>
 
           <article class="contact-panel">
-            <p class="card-label">Open to internships and collaborations</p>
-            <h3>Let's build something.</h3>
-            <p>
-              If you want to know more about a project, have an idea you want a second pair of hands
-              on, or just want to argue about comics, any of these work.
-            </p>
             <div class="contact-actions">
               <a class="btn" href="mailto:hungtn1014@gmail.com">
-                Email me <span aria-hidden="true">→</span>
+                hungtn1014@gmail.com <span aria-hidden="true">→</span>
               </a>
-              <a class="btn" href="https://www.linkedin.com/in/hungtn1014" target="_blank" rel="noopener">
-                LinkedIn <span aria-hidden="true">→</span>
-              </a>
-              <a class="btn" href="https://www.instagram.com/ughhung" target="_blank" rel="noopener">
-                Instagram <span aria-hidden="true">→</span>
+              <a
+                class="btn"
+                href="https://www.linkedin.com/in/hungtn1014"
+                target="_blank"
+                rel="noopener"
+              >
+                linkedin.com/in/hungtn1014 <span aria-hidden="true">→</span>
               </a>
             </div>
           </article>
@@ -274,9 +447,19 @@
     <!-- ====== FOOTER ====== -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p><strong>Hung Nguyen</strong> · Portfolio</p>
-        <p>Powered by 💥 and code.</p>
+        <p><strong>Hung Nguyen</strong></p>
+        <p>Powered by &lt;3 and code.</p>
       </div>
     </footer>
+
+    <!-- ====== COMIC MODAL ====== -->
+    <dialog class="comic-modal" id="comic-modal">
+      <button class="comic-close" type="button" aria-label="Close comic">
+        <span aria-hidden="true">&#10005;</span>
+      </button>
+      <div class="comic-stage"></div>
+    </dialog>
+
+    <script src="app.js" defer></script>
   </body>
 </html>
