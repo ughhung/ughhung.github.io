@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Hung Nguyen's portfolio — a comic-panel pocket dimension holding five student software projects."
+      content="Hung Nguyen's portfolio — a comic-panel pocket dimension holding six student software projects."
     />
     <meta name="theme-color" content="#0b3558" />
     <title>Hung Nguyen | Portfolio</title>
@@ -21,13 +21,13 @@
     <meta property="og:title" content="Hung Nguyen | Portfolio" />
     <meta
       property="og:description"
-      content="A comic-panel pocket dimension holding five student software projects — a Spotify wrap generator, a computer-vision ASL game, a peer-to-peer lending contract and more."
+      content="A comic-panel pocket dimension holding six student software projects — an ASL-powered kart racer, a Spotify wrap generator, a computer-vision ASL game, a peer-to-peer lending contract and more."
     />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Hung Nguyen | Portfolio" />
     <meta
       name="twitter:description"
-      content="A comic-panel pocket dimension holding five student software projects."
+      content="A comic-panel pocket dimension holding six student software projects."
     />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -113,11 +113,71 @@
           <div class="section-heading section-heading-solo">
             <div>
               <p class="section-label">02 · My projects</p>
-              <h2>Five Projects.</h2>
+              <h2>Six Projects.</h2>
             </div>
           </div>
 
           <div class="project-grid">
+            <article class="project-card">
+              <figure class="project-shot">
+                <img src="images/signracers.png" alt="Sign Racers logo" loading="lazy" />
+                <figcaption class="tag-pill">iPhone game</figcaption>
+              </figure>
+              <div class="project-body">
+                <p class="card-label">Game · Sign language</p>
+                <h3>Sign Racers</h3>
+                <p>A multiplayer kart racer where signing ASL words to your camera powers your kart.</p>
+                <button class="card-trigger" type="button" data-comic="comic-signracers" data-title="Sign Racers">
+                  Read<span class="sr-only"> Sign Racers's comic</span> <span aria-hidden="true">→</span>
+                </button>
+              </div>
+
+              <!-- One-page comic for the modal: 5 panels -->
+              <template id="comic-signracers">
+                <div class="comic-page">
+                  <div class="panel panel-lead">
+                    <p class="panel-caption">Game · Sign language</p>
+                    <h3 class="panel-title">Sign Racers</h3>
+                    <p class="panel-tagline">Sign to boost. Tap to race.</p>
+                  </div>
+
+                  <div class="panel panel-tall panel-problem">
+                    <p class="panel-caption">The problem</p>
+                    <p class="panel-hook">Practice is a grind.</p>
+                    <p class="panel-copy">Learning a sign takes repetition, and drilling flashcards alone gets old fast. Sign Racers hides the practice inside a race: every boost and power-up is earned by signing a word.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">What it is</p>
+                    <p class="panel-copy">An online kart racer for up to four players. Tap a power-up, sign the word to your phone's camera, and a correct sign fires a boost, a shield or a shot. Tap to Race mode lets anyone play by matching a sign video to its word, and coins from correct signs unlock kart skins.</p>
+                  </div>
+
+                  <div class="panel">
+                    <p class="panel-caption">Tech stack</p>
+                    <ul class="chip-row">
+                      <li>Unity</li>
+                      <li>C#</li>
+                      <li>Photon Fusion 2</li>
+                      <li>SLRGTk</li>
+                      <li>iOS</li>
+                      <li>URP</li>
+                    </ul>
+                    <p class="panel-note">Built on my Georgia Tech research group's sign language recognition toolkit.</p>
+                  </div>
+
+                  <div class="panel panel-wide panel-end">
+                    <p class="panel-caption">See it for yourself</p>
+                    <p class="panel-copy">Watch the short trailer, or the full demo for a longer look at the game.</p>
+                    <div class="panel-links">
+                      <a class="btn" href="https://www.youtube.com/shorts/ZKiAo_vz9PI" target="_blank" rel="noopener">Watch the trailer <span aria-hidden="true">→</span></a>
+                      <a class="btn" href="https://www.youtube.com/watch?v=lH_RKao0amg" target="_blank" rel="noopener">Watch the demo <span aria-hidden="true">→</span></a>
+                      <a class="btn" href="https://github.com/ughhung/SignRacers" target="_blank" rel="noopener">View the code <span aria-hidden="true">→</span></a>
+                    </div>
+                  </div>
+                </div>
+              </template>
+            </article>
+
             <article class="project-card">
               <figure class="project-shot">
                 <img src="images/wrappify.png" alt="Screenshot of the Wrappify app" loading="lazy" />
